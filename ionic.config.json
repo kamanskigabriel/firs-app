@@ -1,0 +1,7 @@
+{
+  "name": "firs-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
